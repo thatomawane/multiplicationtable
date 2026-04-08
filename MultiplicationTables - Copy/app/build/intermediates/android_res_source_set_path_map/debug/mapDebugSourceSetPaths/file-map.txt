@@ -1,0 +1,7 @@
+za.ac.iie.multiplicationtables.app-pngs-0 C:\Users\Thato\OneDrive\Desktop\MultiplicationTables\app\build\generated\res\pngs\debug
+za.ac.iie.multiplicationtables.app-updated_navigation_xml-1 C:\Users\Thato\OneDrive\Desktop\MultiplicationTables\app\build\generated\updated_navigation_xml\debug
+za.ac.iie.multiplicationtables.app-packageDebugResources-2 C:\Users\Thato\OneDrive\Desktop\MultiplicationTables\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+za.ac.iie.multiplicationtables.app-packageDebugResources-3 C:\Users\Thato\OneDrive\Desktop\MultiplicationTables\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+za.ac.iie.multiplicationtables.app-debug-4 C:\Users\Thato\OneDrive\Desktop\MultiplicationTables\app\build\intermediates\merged_res\debug\mergeDebugResources
+za.ac.iie.multiplicationtables.app-debug-5 C:\Users\Thato\OneDrive\Desktop\MultiplicationTables\app\src\debug\res
+za.ac.iie.multiplicationtables.app-main-6 C:\Users\Thato\OneDrive\Desktop\MultiplicationTables\app\src\main\res
